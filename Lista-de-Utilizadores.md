@@ -1,6 +1,3 @@
-# Lista de Utilizadores
-
-
 1. **Visitantes**
 
 
